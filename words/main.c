@@ -111,15 +111,15 @@ int main (int argc, char *argv[]) {
 
    // Stack size
    getrlimit(RLIMIT_STACK, &rl);
-   printf("stack size: %llu\n", (unsigned long long)rl.rlim_cur);
+   printf("stack size: %lu\n", rl.rlim_cur);
 
    // Process limit
    getrlimit(RLIMIT_NPROC, &rl);
-   printf("process limit: %llu\n", (unsigned long long)rl.rlim_cur);
+   printf("process limit: %lu\n", rl.rlim_cur);
 
    // Max file descriptors
    getrlimit(RLIMIT_NOFILE, &rl);
-   printf("max file descriptors: %llu\n", (unsigned long long)rl.rlim_cur);
+   printf("max file descriptors: %lu\n", rl.rlim_cur);
   while ((i = getopt_long(argc, argv, "cfh", long_options, NULL)) != -1) {
       switch (i) {
           case 'c':

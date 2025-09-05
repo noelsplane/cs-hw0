@@ -1,3 +1,4 @@
+
 #include <stdio.h>
 
 int recur(int i) {
@@ -8,6 +9,10 @@ int recur(int i) {
     if (i > 0) {
         return recur(i - 1);
     }
+    return 0;
+}
 
+int main() {
+    recur(5);
     return 0;
 }
